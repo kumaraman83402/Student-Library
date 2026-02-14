@@ -1,0 +1,1 @@
+ # Student Library Management System is a Python-based application designed to manage library operations efficiently. It allows users to add, issue, return, and track books, while maintaining student records in a simple and user-friendly way.
